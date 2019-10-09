@@ -1,0 +1,8 @@
+# Encoder Configuration
+To configure the encoder type 'ENC' and press enter. The control will automatically perform the following test:
+## Check for encoder input
+The drive will activate at its lowest setting and test for encoder input. If no input is detected from the encoder after 500ms, output will increase until the drive is at 25% of its maximum value. If no input is detected, encoder configuration will fail.
+### Encoder input failed (ENC_FAL)
+With no encoder input at all the control cannot properly function as a closed loop control. The control will alert the user with the message 'ENC_FAIL' and exit encoder configuration. Since there was no encoder detected there will be no other options available for tuning or configuration.
+### Encoder input pass (ENC_PAS)
+After encoder input is detected the control will prompt the user with 'ENC_CNT'. The user will enter the pulse per rotation (PPR) count of the encoder. DO NOT enter the cycles per rotation count (CPR). A 100 PPR encoder will have 100 low-high changes in a single rotation. If its a quadrature encoder these changes will be read on 2 channels which gives a count of 200 PPR. Finally the drive will run the motor in both directions to determine if its  a quadrature encoder type. If it detects a count up in one direction and a count down in the opposite direction, the mode will be set to quadrature mode and both channels will be used. The controll will now know that it should multiply 100 x 4 (quadrature) to get the total count of changes in a rotation (100ppr x 4 = 400cpr). If it does not detect that its a quadrature encoder, it will be set in simple mode and only one channel will be used, because the control assumes there is no other channel. 

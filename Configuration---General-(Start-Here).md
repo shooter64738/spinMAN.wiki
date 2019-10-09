@@ -8,5 +8,6 @@ Set the controller into 'Settings' mode by connecting a usb cable to the control
 ## Exiting 'Settings' mode
 Set the controller back to a control mode mode by typing 'EXIT' and press enter.
 ## Adjusting the settings
-### Encoder configuration
+### [Encoder configuration](https://github.com/shooter64738/spinMAN/wiki/Configuration---Encoder)
+To configure the encoder type 'ENC' and press enter. Follow the [Encoder configuration](https://github.com/shooter64738/spinMAN/wiki/Configuration---Encoder) link for details.
 

@@ -1,3 +1,4 @@
+# Warning regarding the power solutions motor driver!
 # General:<br>
 This project was inspired after long searches to find a decent spindle driver that was AFFORDABLE. There are servo based solutions out there that are turn-key but didn't interface to motion controls like grbl very well. That has inspired me to create the spinMAN project. 
 This firmware is best suited using a power solutions motor controller. Some features may not work correctly or be available with other drivers. 

@@ -9,6 +9,7 @@ I am using a 100ppr (400cpr) quadrature encoder, with reliable rpm and position 
 Wiring instructions for various board types:
 1. [Atmel 328P (Arduino UNO and Arduino NANO)](https://github.com/shooter64738/spinMAN/wiki/Atmel-328P-Wiring)
 2. Atmel SAMD21 ARM (Arduino ZERO)
+3. Atmel 2560 (Arduino Mega2560)
 
 **Motor Drivers:**<br>
 Power Solutions<br>
